@@ -344,9 +344,11 @@ In 2022, as an undergraduate at Concordia University, I was awarded an [NSERC US
   <span class="tag-aplab">Algorithmic Accountability</span>
 </div>
 
+<!--
 <span style="color: #000; font-weight: 900; font-size: 1.15em; text-transform: uppercase; letter-spacing: 0.07em; display: block; margin-top: 0; margin-bottom: 0.8em; -webkit-text-stroke: 0.7px #000;">Emerging Interests</span>
 
 As my work in ethics, governance, and responsible AI has grown, so has my curiosity about the intersection of AI and cybersecurity, particularly around agentic AI systems, resilient infrastructures, and cyber-physical systems. As AI becomes more autonomous and more deeply embedded in critical infrastructure, the questions of how these systems fail, how they are attacked, and how they are made robust feel both urgent and underexplored. This is where I am leaning in next, toward AI safety, and where I hope to contribute. Earlier interests, including participation in the [Climate Change AI Summer School](https://drive.google.com/file/d/13m7Vtn1vXnPvK0c-UG-B_teOFsR2jd6E/view?usp=sharing), shaped how I think about systems-level risk and the societal consequences of technological decisions, a thread that runs through everything I work on today.
+-->
 
 ## Scholarships, Awards and Honors
 <div style="margin-top: 20px;"></div>
