@@ -1,6 +1,8 @@
 ---
 title: "VIRTUES: A Design-Fiction Framework for Eliciting the Values of Sustainable and Responsible Surgical Innovation"
 collection: publications
+# Unpublished while in preparation. Remove the line below to restore the card and page.
+published: false
 status: "in-preparation"
 peer_reviewed: false
 hide_peer_reviewed: true

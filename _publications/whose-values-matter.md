@@ -1,6 +1,8 @@
 ---
 title: "Whose Values Matter? Ethical Pluralism and Public Attention in Healthcare AI"
 collection: publications
+# Unpublished while in preparation. Remove the line below to restore the card and page.
+published: false
 status: "in-preparation"
 peer_reviewed: false
 hide_peer_reviewed: true
