@@ -116,7 +116,7 @@ redirect_from:
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    margin: 0px 28px;
+    margin: 0px 21px;
     text-decoration: none !important;
     transition: transform 0.2s ease;
   }
@@ -145,8 +145,8 @@ redirect_from:
   }
   .affiliation-set {
     display: inline-flex;
-    gap: 48px;
-    padding-right: 48px;
+    gap: 36px;
+    padding-right: 36px;
   }
   .page__content p {
     line-height: 1.65;
