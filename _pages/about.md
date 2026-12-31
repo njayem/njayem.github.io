@@ -324,14 +324,6 @@ Since then, my interests have expanded from human-computer interaction into resp
 
 Through participatory and anticipatory approaches, I explore how competing values and their associated trade-offs can be identified before they become embedded in technological systems. This led to the development of [VIRTUES](https://papers.miccai.org/miccai-2026-sat/paper/FAIMI-BRIDGE-EPIMI_029.pdf), a ten-value framework for anticipatory fairness evaluation, informed by stakeholder deliberation and design fictions, and accepted at MICCAI 2026.
 
-<div class="research-section-tags">
-  <span class="tag-aplab">HCI</span>
-  <span class="tag-aplab">Responsible AI</span>
-  <span class="tag-aplab">AI Governance</span>
-  <span class="tag-aplab">Value-Sensitive Design</span>
-  <span class="tag-aplab">Algorithmic Accountability</span>
-</div>
-
 At Concordia University and Mila, my master's thesis, [HEARD](/projects/heard/) (Holistic Evaluation and Accountability for Reliable Diagnostics), investigates speech as a biomarker for the detection and longitudinal monitoring of Parkinson's disease. My work encompasses longitudinal speech dataset development, speech foundation models, confounder-aware model auditing and participatory foresight, examining both the technical performance of these systems and the conditions necessary for their responsible clinical deployment.
 
 As an Applied Data Scientist at the [Douglas Research Centre](https://douglas.research.mcgill.ca/), Canada's second-largest mental health research centre, I develop and manage the data infrastructure underlying the Voici Speech Bank.
@@ -339,14 +331,6 @@ As an Applied Data Scientist at the [Douglas Research Centre](https://douglas.re
 I develop pipelines for cleaning, aligning and integrating longitudinal speech and transcript data across multisite clinical studies, while overseeing participant data management in REDCap. My work also encompasses speech, language and discourse analysis, statistical modeling and machine learning, investigating associations between speech-derived features, clinical symptoms and cognition while accounting for demographic and clinical confounders.
 
 More recently, my first-author work has examined the linguistic, clinical and architectural factors influencing automatic speech recognition performance in psychiatric speech.
-
-<div class="research-section-tags">
-  <span class="tag-douglas">AI for Psychiatry</span>
-  <span class="tag-douglas">Speech Processing</span>
-  <span class="tag-douglas">NLP</span>
-  <span class="tag-douglas">Clinical Data Management</span>
-  <span class="tag-douglas">Data Science</span>
-</div>
 
 My interests have grown well beyond that. I have never been able to look at a technical problem without also seeing its social and ethical dimensions. Technology is not a neutral artifact, and once you understand that, the questions follow naturally. Why does this fail for certain populations? What moral values are embedded in the systems we are building? Who gets to define what responsible deployment actually looks like? That curiosity is what keeps pulling me across so many different disciplines. The work I care about most lives at the intersection of all of them.
 
