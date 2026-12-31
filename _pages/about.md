@@ -249,19 +249,19 @@ redirect_from:
 <div class="affiliation-marquee" aria-label="Affiliations">
   <div class="affiliation-track" id="affiliation-track">
    <div class="affiliation-set" id="affiliation-set-a">
-    <a href="https://www.concordia.ca/" class="affiliation-tag" target="_blank"><img src="/images/concordia-logo.png" alt="Concordia University" class="affiliation-logo"></a>
-    <a href="https://mila.quebec/en" class="affiliation-tag" target="_blank"><img src="/images/mila-logo.png" alt="Mila" class="affiliation-logo"></a>
-    <a href="https://www.mcgill.ca/" class="affiliation-tag" target="_blank"><img src="/images/mcgill.svg" alt="McGill University" class="affiliation-logo"></a>
+    <a href="https://www.concordia.ca/" class="affiliation-tag" target="_blank"><img src="/images/affil-concordia.png" alt="Concordia University" class="affiliation-logo"></a>
+    <a href="https://mila.quebec/en" class="affiliation-tag" target="_blank"><img src="/images/affil-mila.png" alt="Mila" class="affiliation-logo"></a>
+    <a href="https://www.mcgill.ca/" class="affiliation-tag" target="_blank"><img src="/images/affil-mcgill.png" alt="McGill University" class="affiliation-logo"></a>
    </div>
    <div class="affiliation-set" aria-hidden="true">
-    <a href="https://www.concordia.ca/" class="affiliation-tag" target="_blank" aria-hidden="true"><img src="/images/concordia-logo.png" alt="Concordia University" class="affiliation-logo"></a>
-    <a href="https://mila.quebec/en" class="affiliation-tag" target="_blank" aria-hidden="true"><img src="/images/mila-logo.png" alt="Mila" class="affiliation-logo"></a>
-    <a href="https://www.mcgill.ca/" class="affiliation-tag" target="_blank" aria-hidden="true"><img src="/images/mcgill.svg" alt="McGill University" class="affiliation-logo"></a>
+    <a href="https://www.concordia.ca/" class="affiliation-tag" target="_blank" aria-hidden="true"><img src="/images/affil-concordia.png" alt="Concordia University" class="affiliation-logo"></a>
+    <a href="https://mila.quebec/en" class="affiliation-tag" target="_blank" aria-hidden="true"><img src="/images/affil-mila.png" alt="Mila" class="affiliation-logo"></a>
+    <a href="https://www.mcgill.ca/" class="affiliation-tag" target="_blank" aria-hidden="true"><img src="/images/affil-mcgill.png" alt="McGill University" class="affiliation-logo"></a>
    </div>
    <div class="affiliation-set" aria-hidden="true">
-    <a href="https://www.concordia.ca/" class="affiliation-tag" target="_blank" aria-hidden="true"><img src="/images/concordia-logo.png" alt="Concordia University" class="affiliation-logo"></a>
-    <a href="https://mila.quebec/en" class="affiliation-tag" target="_blank" aria-hidden="true"><img src="/images/mila-logo.png" alt="Mila" class="affiliation-logo"></a>
-    <a href="https://www.mcgill.ca/" class="affiliation-tag" target="_blank" aria-hidden="true"><img src="/images/mcgill.svg" alt="McGill University" class="affiliation-logo"></a>
+    <a href="https://www.concordia.ca/" class="affiliation-tag" target="_blank" aria-hidden="true"><img src="/images/affil-concordia.png" alt="Concordia University" class="affiliation-logo"></a>
+    <a href="https://mila.quebec/en" class="affiliation-tag" target="_blank" aria-hidden="true"><img src="/images/affil-mila.png" alt="Mila" class="affiliation-logo"></a>
+    <a href="https://www.mcgill.ca/" class="affiliation-tag" target="_blank" aria-hidden="true"><img src="/images/affil-mcgill.png" alt="McGill University" class="affiliation-logo"></a>
    </div>
   </div>
 </div>
