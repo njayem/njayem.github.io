@@ -116,7 +116,7 @@ redirect_from:
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    margin: 0px 14px;
+    margin: 0px 28px;
     text-decoration: none !important;
     transition: transform 0.2s ease;
   }
@@ -125,7 +125,7 @@ redirect_from:
     cursor: pointer;
   }
   .affiliation-logo {
-    height: 48px;
+    height: 36px;
     width: auto;
     object-fit: contain;
     display: block;
@@ -145,8 +145,8 @@ redirect_from:
   }
   .affiliation-set {
     display: inline-flex;
-    gap: 24px;
-    padding-right: 24px;
+    gap: 48px;
+    padding-right: 48px;
   }
   .page__content p {
     line-height: 1.65;
