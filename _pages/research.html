@@ -412,7 +412,7 @@ author_profile: true
 <div class="research-cards-wrapper">
 
 {% if review.size > 0 %}
-<p class="section-heading"><span>Submitted</span><span class="count">{{ review.size }}</span></p>
+<p class="section-heading"><span>Under Revision</span><span class="count">{{ review.size }}</span></p>
 {% for pub in review %}
 <div class="pub-card status-review">
   {% if pub.preview_images %}
@@ -625,7 +625,7 @@ author_profile: true
   <p class="pub-meta"><strong style="color:#aaa;">Authors:</strong> <span>{{ pub.citation | split: '(' | first | strip | replace: "El-Mufti, N.", "<span style='font-weight:600;font-size:1.08em;color:#000;'>El-Mufti, N.</span>" | replace: "*", "<sup style='font-weight:400;font-size:0.9em;'>*</sup>" }}</span></p>
   {% endunless %}
   {% if pub.venue %}
-  <p class="pub-meta"><strong style="color:#aaa;">{{ pub.venue_label | default: "Venue" }}:</strong> <span{% if pub.venue == "Coming soon" %} style="font-style:italic; font-weight:400; color:#aaa;"{% else %} style="font-weight:400; color:#000;"{% endif %}>{{ pub.venue }}</span></p>
+  <p class="pub-meta"><strong style="color:#aaa;">{{ pub.venue_label | default: "Target Venue" }}:</strong> <span{% if pub.venue == "Coming soon" %} style="font-style:italic; font-weight:400; color:#aaa;"{% else %} style="font-weight:400; color:#000;"{% endif %}>{{ pub.venue }}</span></p>
   {% endif %}
   {% if pub.journal %}
   <p class="pub-meta"><strong style="color:#aaa;">{{ pub.journal_label | default: "Journal" }}:</strong> <span{% if pub.journal == "Coming soon" %} style="font-style:italic; font-weight:400; color:#aaa;"{% else %} style="font-weight:400; color:#000;"{% endif %}>{{ pub.journal }}</span></p>
@@ -633,9 +633,6 @@ author_profile: true
   {% if pub.proceedings %}
   <p class="pub-meta"><strong style="color:#aaa;">Proceedings:</strong> <span{% if pub.proceedings == "Coming soon" %} style="font-style:italic; font-weight:400; color:#aaa;"{% else %} style="font-weight:400; color:#000;"{% endif %}>{{ pub.proceedings }}</span></p>
   {% endif %}
-  {% unless pub.hide_peer_reviewed %}
-  <p class="pub-meta"><strong style="color:#aaa;">Peer-Reviewed:</strong> <span style="font-weight:400; color:#000;">{% if pub.peer_reviewed %}Yes{% else %}No{% endif %}</span></p>
-  {% endunless %}
   <hr class="pub-divider">
   <p class="pub-abstract-label">Abstract</p>
   {% assign raw = pub.content | strip_html | strip %}

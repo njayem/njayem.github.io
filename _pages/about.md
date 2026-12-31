@@ -316,25 +316,13 @@ redirect_from:
 
 ## About Me
 
-My academic journey began with a Bachelor of Engineering in Software Engineering from [Concordia University](https://www.concordia.ca/), where I built a solid foundation in problem-solving, critical thinking, and human-centered systems design. I am now an interdisciplinary researcher and Master's student at Concordia University and [Mila](https://mila.quebec/en). In my thesis, [HEARD](/projects/heard/) (Holistic Evaluation and Accountability for Reliable Diagnostics), I ask what it takes for speech AI in Parkinson's disease to earn the trust of those who rely on it, before it is embedded in clinical practice.
+My academic journey began with a Bachelor of Engineering in Software Engineering from [Concordia University](https://www.concordia.ca/). I am now an applied data scientist and master's student in computer science at Concordia University and [Mila](https://mila.quebec/en).
 
-My interests have grown well beyond that. I have never been able to look at a technical problem without also seeing its social and ethical dimensions. Technology is not a neutral artifact, and once you understand that, the questions follow naturally. Why does this fail for certain populations? What moral values are embedded in the systems we are building? Who gets to define what responsible deployment actually looks like? That curiosity is what keeps pulling me across so many different disciplines. The work I care about most lives at the intersection of all of them.
+In 2022, as an undergraduate at Concordia University, I received an [NSERC Undergraduate Student Research Award (USRA)](https://www.nserc-crsng.canada.ca/Students-Etudiants/UG-PC/USRA-BRPC_eng.asp) to investigate surgeons' workflow challenges in ventriculostomy and design prototypes aimed at improving surgical precision. This work led to a [publication](https://link.springer.com/chapter/10.1007/978-3-031-23223-7_5) at [MICCAI 2022](https://conferences.miccai.org/2022/en/MICCAI2022-WORKSHOPS.html)'s [EPIMI](https://sites.google.com/view/epimi) Workshop. It was during this project that I discovered my passion for research and what ultimately motivated me to pursue graduate studies.
 
-<span style="color: #102e70; font-weight: 900; font-size: 1.15em; text-transform: uppercase; letter-spacing: 0.07em; display: block; margin-top: 0; margin-bottom: 0.8em; -webkit-text-stroke: 0.7px #102e70;">The Douglas Research Centre · McGill University · CIUSSS de l'Ouest-de-l'Île-de-Montréal</span>
+Since then, my interests have expanded from human-computer interaction into responsible AI, governance and ethics, guided by a fundamental question: whose values does clinical AI serve?
 
-As a Clinical Data Scientist at the [Douglas Research Centre](https://douglas.research.mcgill.ca/), Canada's second-largest mental health research centre, I build and maintain the data infrastructure of the Voici Speech Bank. I develop pipelines that clean, align and structure longitudinal clinical speech and transcripts across multisite studies, and I manage data collection in REDCap. I also run statistical analyses linking speech features to symptoms and cognition across patient and control cohorts, controlling for demographic and clinical confounds. This infrastructure supports multiple studies on speech, language and discourse in psychosis and relapse prediction.
-
-<div class="research-section-tags">
-  <span class="tag-douglas">AI for Psychiatry</span>
-  <span class="tag-douglas">Speech Processing</span>
-  <span class="tag-douglas">NLP</span>
-  <span class="tag-douglas">Clinical Data Management</span>
-  <span class="tag-douglas">Data Science</span>
-</div>
-
-<span style="color: #3f968a; font-weight: 900; font-size: 1.15em; text-transform: uppercase; letter-spacing: 0.07em; display: block; margin-top: 0; margin-bottom: 0.8em; -webkit-text-stroke: 0.7px #3f968a;">Responsible AI and Governance</span>
-
-In 2022, as an undergraduate at Concordia University, I was awarded an [NSERC USRA](https://www.nserc-crsng.canada.ca/Students-Etudiants/UG-PC/USRA-BRPC_eng.asp), a federal research award, to study surgeons' workflow challenges in ventriculostomy, one of neurosurgery's most error-prone procedures, and to design prototypes that reduce misplacement and improve surgical precision. That project led to a [publication](https://link.springer.com/chapter/10.1007/978-3-031-23223-7_5) at [MICCAI 2022](https://conferences.miccai.org/2022/en/MICCAI2022-WORKSHOPS.html)'s [EPIMI](https://sites.google.com/view/epimi) workshop, and it was there that I discovered I loved research. Since then, my focus has expanded from HCI into responsible AI, governance and ethics, guided by one question: whose values does clinical AI serve? Every system quietly settles trade-offs between competing values, while others live with the result. Using participatory and anticipatory methods, I bring those conflicts to the surface, with the people they affect, before they become embedded in practice. This culminated in [VIRTUES](https://papers.miccai.org/miccai-2026-sat/paper/FAIMI-BRIDGE-EPIMI_029.pdf), a ten-value framework for anticipatory fairness evaluation, built through stakeholder deliberation and design fictions, a strategic foresight method that explores plausible futures before they arrive. Although developed for surgical AI, it is intended to be transferable to any AI system whose decisions affect people's lives. I now hold my own work to the same standard, using VIRTUES as a core tool in my responsible AI practice.
+Through participatory and anticipatory approaches, I explore how competing values and their associated trade-offs can be identified before they become embedded in technological systems. This led to the development of [VIRTUES](https://papers.miccai.org/miccai-2026-sat/paper/FAIMI-BRIDGE-EPIMI_029.pdf), a ten-value framework for anticipatory fairness evaluation, informed by stakeholder deliberation and design fictions, and accepted at MICCAI 2026.
 
 <div class="research-section-tags">
   <span class="tag-aplab">HCI</span>
@@ -344,13 +332,31 @@ In 2022, as an undergraduate at Concordia University, I was awarded an [NSERC US
   <span class="tag-aplab">Algorithmic Accountability</span>
 </div>
 
+At Concordia University and Mila, my master's thesis, [HEARD](/projects/heard/) (Holistic Evaluation and Accountability for Reliable Diagnostics), investigates speech as a biomarker for the detection and longitudinal monitoring of Parkinson's disease. My work encompasses longitudinal speech dataset development, speech foundation models, confounder-aware model auditing and participatory foresight, examining both the technical performance of these systems and the conditions necessary for their responsible clinical deployment.
+
+As an Applied Data Scientist at the [Douglas Research Centre](https://douglas.research.mcgill.ca/), Canada's second-largest mental health research centre, I develop and manage the data infrastructure underlying the Voici Speech Bank.
+
+I develop pipelines for cleaning, aligning and integrating longitudinal speech and transcript data across multisite clinical studies, while overseeing participant data management in REDCap. My work also encompasses speech, language and discourse analysis, statistical modeling and machine learning, investigating associations between speech-derived features, clinical symptoms and cognition while accounting for demographic and clinical confounders.
+
+More recently, my first-author work has examined the linguistic, clinical and architectural factors influencing automatic speech recognition performance in psychiatric speech.
+
+<div class="research-section-tags">
+  <span class="tag-douglas">AI for Psychiatry</span>
+  <span class="tag-douglas">Speech Processing</span>
+  <span class="tag-douglas">NLP</span>
+  <span class="tag-douglas">Clinical Data Management</span>
+  <span class="tag-douglas">Data Science</span>
+</div>
+
+My interests have grown well beyond that. I have never been able to look at a technical problem without also seeing its social and ethical dimensions. Technology is not a neutral artifact, and once you understand that, the questions follow naturally. Why does this fail for certain populations? What moral values are embedded in the systems we are building? Who gets to define what responsible deployment actually looks like? That curiosity is what keeps pulling me across so many different disciplines. The work I care about most lives at the intersection of all of them.
+
 <!--
 <span style="color: #000; font-weight: 900; font-size: 1.15em; text-transform: uppercase; letter-spacing: 0.07em; display: block; margin-top: 0; margin-bottom: 0.8em; -webkit-text-stroke: 0.7px #000;">Emerging Interests</span>
 
 As my work in ethics, governance, and responsible AI has grown, so has my curiosity about the intersection of AI and cybersecurity, particularly around agentic AI systems, resilient infrastructures, and cyber-physical systems. As AI becomes more autonomous and more deeply embedded in critical infrastructure, the questions of how these systems fail, how they are attacked, and how they are made robust feel both urgent and underexplored. This is where I am leaning in next, toward AI safety, and where I hope to contribute. Earlier interests, including participation in the [Climate Change AI Summer School](https://drive.google.com/file/d/13m7Vtn1vXnPvK0c-UG-B_teOFsR2jd6E/view?usp=sharing), shaped how I think about systems-level risk and the societal consequences of technological decisions, a thread that runs through everything I work on today.
 -->
 
-## Scholarships, Awards and Honors
+## Awards & Funding
 <div style="margin-top: 20px;"></div>
 
 <table border="1">
@@ -420,7 +426,7 @@ As my work in ethics, governance, and responsible AI has grown, so has my curios
 </table>
 
 
-## Leadership, Service and Engagement
+## Leadership & Community Engagement
 <div style="margin-top: 20px;"></div>
 
 <table border="1">
